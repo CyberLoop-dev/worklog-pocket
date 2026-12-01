@@ -1,0 +1,8 @@
+{
+  "name": "worklog-pocket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first work session timer and portable activity log.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
